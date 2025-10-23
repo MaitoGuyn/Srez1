@@ -1,0 +1,34 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="Srez1.MaterialPage">
+  <Grid RowDefinitions="Auto, Auto">
+      <Grid Margin="20,20,0,20">
+          <Grid.ColumnDefinitions>
+           <ColumnDefinition Width="Auto"></ColumnDefinition>
+           <ColumnDefinition Width="Auto"></ColumnDefinition>
+           <ColumnDefinition Width="Auto"></ColumnDefinition>
+           <ColumnDefinition Width="Auto"></ColumnDefinition>
+           <ColumnDefinition Width="Auto"></ColumnDefinition>
+            <ColumnDefinition Width="Auto"></ColumnDefinition>
+          </Grid.ColumnDefinitions>
+
+		   <Button Grid.Column="1" Background="#546F94" Content="Back" Click="Back"  Margin="0,0,20,0"/>
+           
+      </Grid>
+	  <DataGrid Background="#ABCFCE" Grid.Row="1" Name="MaterialDataGrid" AutoGenerateColumns="False" Margin="20,0,0,0">
+          <DataGrid.Columns>
+             <DataGridTextColumn Header = "Name" Binding="{Binding Name}"/>
+             <DataGridTextColumn Header = "MatrialType_Id" Binding="{Binding MatrialType_Id}"/>
+             <DataGridTextColumn Header = "Price for unit Material" Binding="{Binding PriceUnitMaterial}"/>
+             <DataGridTextColumn Header = "Quantity stock" Binding="{Binding QuantityStock}"/>
+              <DataGridTextColumn Header = "Min quantity" Binding="{Binding MinQuantity}"/>
+              <DataGridTextColumn Header = "Quantity package" Binding="{Binding QuantityPackage}"/>
+              <DataGridTextColumn Header = "Units of measurement" Binding="{Binding Units_of_measurement}"/>
+              <DataGridTextColumn Header = "Product_Id" Binding="{Binding Product_Id}"/>
+          </DataGrid.Columns>
+      </DataGrid>
+  </Grid>
+</UserControl>

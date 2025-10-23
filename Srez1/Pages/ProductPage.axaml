@@ -1,0 +1,31 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="Srez1.ProductPage">
+  <Grid RowDefinitions="Auto, Auto">
+      <Grid Margin="20,20,0,20">
+          <Grid.ColumnDefinitions>
+           <ColumnDefinition Width="Auto"></ColumnDefinition>
+           <ColumnDefinition Width="Auto"></ColumnDefinition>
+           <ColumnDefinition Width="Auto"></ColumnDefinition>
+           <ColumnDefinition Width="Auto"></ColumnDefinition>
+           <ColumnDefinition Width="Auto"></ColumnDefinition>
+            <ColumnDefinition Width="Auto"></ColumnDefinition>
+          </Grid.ColumnDefinitions>
+
+		   <Button Grid.Column="0" Background="#546F94" Content="To materials" Click="ToMaterials"  Margin="0,0,20,0"/>
+          <Button Grid.Column="1" Background="#546F94" Content="Create/Edit" Click="CreateEditBT"  Margin="0,0,20,0"/>
+      </Grid>
+	  <DataGrid Background="#ABCFCE" Grid.Row="1" Name="ProductDataGrid" AutoGenerateColumns="False" Margin="20,0,0,0">
+          <DataGrid.Columns>
+             <DataGridTextColumn Header = "ID" Binding="{Binding Id}"/>
+             <DataGridTextColumn Header = "Name" Binding="{Binding ProductType.Name}"/>
+             <DataGridTextColumn Header = "Description" Binding="{Binding Description}"/>
+<!--             <DataGridTextColumn Header = "ImgUrl" Binding="{Binding ImgUrl}"/>-->
+             <DataGridTextColumn Header = "Minimum cost for partner" Binding="{Binding MinCostForPartner}"/>
+          </DataGrid.Columns>
+      </DataGrid>
+  </Grid>
+</UserControl>
